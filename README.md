@@ -15,13 +15,6 @@
  
 ---
  
-<!-- ═══════════ CONTRIBUTIONS (générée par .github/workflows/snake.yml) ═══════════ -->
-<p align="center">
-  <a href="https://github.com/Justclemax">
-    <img src="https://raw.githubusercontent.com/Justclemax/Justclemax/output/contributions.svg" width="100%" alt="Contributions"/>
-  </a>
-</p>
- 
 <!-- ═══════════ À PROPOS ═══════════ -->
 ### 👨‍💻 À propos
  
