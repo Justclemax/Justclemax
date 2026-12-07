@@ -1,11 +1,11 @@
 <!-- ═══════════ EN-TÊTE ANIMÉ ═══════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d2e,100:00ff88&height=170&section=header&text=Hi%20👋,%20I'm%20Clément&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=GeoSpatial%20ML%20Engineer&descSize=20&descAlignY=60" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d2e,100:00ff88&height=170&section=header&text=Hi%20👋,%20I'm%20Clément&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=ML%20Engineer&descSize=20&descAlignY=60" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Justclemax">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF88&center=true&vCenter=true&width=680&lines=No+Data%2C+No+AI.;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+MLOps;PyTorch+for+training%2C+Rust+for+inference+%F0%9F%A6%80;RAG+%C2%B7+Causal+Inference+%C2%B7+GeoAI;Building+sovereign+AI+for+Africa+%F0%9F%87%A8%F0%9F%87%A9" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF88&center=true&vCenter=true&width=680&lines=No+Data%2C+No+AI.;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+MLOps;PyTorch+for+training%2C+Rust+for+inference+%F0%9F%A6%80;Computer+Vision+%C2%B7+RAG+%C2%B7+Causal+Inference;Building+sovereign+AI+for+Africa+%F0%9F%87%A8%F0%9F%87%A9" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -15,17 +15,22 @@
 
 ---
 
-<!-- ═══════════ PROJETS ═══════════ -->
-### 🚀 Projets phares
+<!-- ═══════════ À PROPOS ═══════════ -->
+### 👨‍💻 À propos
 
-| | Projet | En bref | Stack |
-|:-:|---|---|---|
-| 🛰️ | [**LandCover_UNet**](https://github.com/Justclemax/LandCover_UNet) | Occupation du sol : U-Net entraîné en PyTorch, servi en Rust derrière une API, avec une appli carte | `PyTorch` `Rust` `Dagster` `Streamlit` |
-| 📚 | [**DATA_RAG**](https://github.com/Justclemax/DATA_RAG) | Système RAG pour interroger ses données | `Python` `LLM` |
-| 📈 | [**inference-causale-streamlit**](https://github.com/Justclemax/inference-causale-streamlit) | Prédire n'est pas expliquer : inférence causale en numpy, de Jupyter à Streamlit | `NumPy` `Streamlit` |
-| 🏆 | [**GeoAI Aquaculture Challenge**](https://github.com/Justclemax/GeoAI-Aquaculture-Pond-Identification-Challenge) | Challenge Zindi (FAO × ITU) : détection de bassins d'aquaculture | `LightGBM` `XGBoost` |
-| 🌾 | [**prithvi_crops**](https://github.com/Justclemax/prithvi_crops) | Cartographie des cultures avec le foundation model Prithvi | `PyTorch` `Prithvi` |
-| 🔐 | [**vault-setup**](https://github.com/Justclemax/vault-setup) | Installateur universel HashiCorp Vault (macOS · Linux · EN/FR) | `Shell` `Vault` |
+Je suis **ML Engineer**, originaire de Lubumbashi 🇨🇩 et basé en France. Je suis en **MSc Data Management** à aivancity et apprenti **Développeur IA**. Avant ça, j'ai travaillé comme consultant data science à Dakar.
+
+Mon métier, c'est de faire passer un modèle du notebook à la production : je prépare les données, j'entraîne les modèles en **PyTorch**, je les sers en **Rust** derrière une API et je les suis avec **MLflow**, **Dagster** et **Docker**. Je travaille surtout en vision par ordinateur (images satellite comprises), en RAG et en inférence causale.
+
+- 🎯 Construire des modèles qui servent vraiment, en production
+- 🤝 Collaborer sur des projets ML et open source
+- 🌍 Contribuer à une IA souveraine pour l'Afrique
+- 📂 Mes projets sont dans mes [repositories](https://github.com/Justclemax?tab=repositories)
+
+**Langues**
+- 🇫🇷 Français : courant
+- 🇬🇧 English : B1
+- 🇸🇳 Wolof
 
 ---
 
@@ -74,6 +79,6 @@
   <a href="http://www.instagram.com/justclemax"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00ff88"/></a>
 </p>
 
-<p align="center"><sub>✝️ God First · 🤖 ML · 🦀 Rust · 🇨🇩 Fier Congolais</sub></p>
+<p align="center"><sub>✝️ God First · 🤖 ML Engineer · 🦀 Rust · 🇨🇩 Fier Congolais</sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0b3d2e,100:0d1117&height=110&section=footer" width="100%"/>
