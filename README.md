@@ -18,7 +18,7 @@
 <!-- ═══════════ À PROPOS ═══════════ -->
 ### 👨‍💻 À propos
 
-Je suis **ML Engineer**, en **MSc Data Management** à aivancity et apprenti **Développeur IA**.
+Je suis **ML Engineer**.
 
 **Ce que j'apporte quand on travaille ensemble**
 - 🔎 **Les données d'abord** : je les comprends, je les nettoie, et s'il en manque, je les collecte. *No Data, No AI.*
